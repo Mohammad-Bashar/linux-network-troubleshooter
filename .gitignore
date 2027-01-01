@@ -1,0 +1,9 @@
+#Generated diagnostic reports
+reports/*.txt
+
+#TEMPORARY FILES 
+*.temp
+
+#EDITOR AND OPERATING SYSTEM FILES
+*~
+.DS_Store
